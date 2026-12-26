@@ -1,2 +1,0 @@
-(this.webpackJsonpportfolio=this.webpackJsonpportfolio||[]).push([[0],[,,function(o,t,p){o.exports=p(3)},function(o,t,p){"use strict";p.r(t);p(0),p(5)}],[[2,1,2]]]);
-//# sourceMappingURL=main.1bd2a28c.chunk.js.map
